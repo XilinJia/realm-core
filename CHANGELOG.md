@@ -8,7 +8,7 @@
 ### Fixed
 
 * <How do the end-user experience this issue? what was the impact?> ([#????](https://github.com/realm/realm-core/issues/????), since v?.?.?)
-* None.
+* Opening a Realm file with a corrupt tables array header could cause a native crash instead of throwing `InvalidDatabase` ([PR #1](https://github.com/XilinJia/realm-core/pull/1), since v14.14.2)
 
 ### Breaking changes
 
